@@ -38,6 +38,9 @@ on:
         required: true
         type: boolean
 
+permissions:
+  contents: read
+
 jobs:
   package:
     name: 'Release docker precice/precice for ${{ inputs.version }}'

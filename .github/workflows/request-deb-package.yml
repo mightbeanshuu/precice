@@ -40,6 +40,9 @@ on:
         required: true
         type: string
 
+permissions:
+  contents: read
+
 jobs:
   package:
     name: 'Package ${{ inputs.release }} for ${{ inputs.distro }} ${{ inputs.version }}'

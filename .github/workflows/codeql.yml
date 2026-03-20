@@ -6,6 +6,9 @@ on:
     # Run every Friday 3AM
     - cron: "0 3 * * 5"
 
+permissions:
+  contents: read
+
 concurrency:
   group: ${ {github.event_name }}-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{github.event_name == 'pull_request'}}
